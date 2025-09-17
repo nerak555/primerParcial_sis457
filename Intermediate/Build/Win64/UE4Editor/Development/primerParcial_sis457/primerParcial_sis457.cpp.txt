@@ -1,0 +1,2 @@
+C:\Users\LENOVO\Desktop\SIS457\primerParcial_sis457\Intermediate\Build\Win64\UE4Editor\Development\primerParcial_sis457\Definitions.primerParcial_sis457.h
+C:\Users\LENOVO\Desktop\SIS457\primerParcial_sis457\Source\primerParcial_sis457\primerParcial_sis457.h

@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "primerParcial_sis457",
+			"Path": "C:\\Users\\LENOVO\\Desktop\\SIS457\\primerParcial_sis457\\Source\\primerParcial_sis457.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "primerParcial_sis457Editor",
+			"Path": "C:\\Users\\LENOVO\\Desktop\\SIS457\\primerParcial_sis457\\Source\\primerParcial_sis457Editor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

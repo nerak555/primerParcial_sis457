@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\primerParcial_sis457.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{3103BC15-8CFF-4926-864D-C59B919790C6}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\primerParcial_sis457.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\primerParcial_sis457Editor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Config">
+      <UniqueIdentifier>{CB7D93E8-301A-4B6C-86E4-9EE8A048F53E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\primerParcial_sis457">
+      <UniqueIdentifier>{83267CBB-D9B7-4218-823E-7570B7B915ED}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\primerParcial_sis457\bloque.cpp">
+      <Filter>Source\primerParcial_sis457</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\primerParcial_sis457\bloque.h">
+      <Filter>Source\primerParcial_sis457</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\primerParcial_sis457\primerParcial_sis457.Build.cs">
+      <Filter>Source\primerParcial_sis457</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\primerParcial_sis457\primerParcial_sis457.cpp">
+      <Filter>Source\primerParcial_sis457</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\primerParcial_sis457\primerParcial_sis457.h">
+      <Filter>Source\primerParcial_sis457</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\primerParcial_sis457\primerParcial_sis457Character.cpp">
+      <Filter>Source\primerParcial_sis457</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\primerParcial_sis457\primerParcial_sis457Character.h">
+      <Filter>Source\primerParcial_sis457</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\primerParcial_sis457\primerParcial_sis457GameMode.cpp">
+      <Filter>Source\primerParcial_sis457</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\primerParcial_sis457\primerParcial_sis457GameMode.h">
+      <Filter>Source\primerParcial_sis457</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\primerParcial_sis457\Puerta.cpp">
+      <Filter>Source\primerParcial_sis457</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\primerParcial_sis457\Puerta.h">
+      <Filter>Source\primerParcial_sis457</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

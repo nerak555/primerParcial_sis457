@@ -1,0 +1,5 @@
+C:\Users\LENOVO\Desktop\SIS457\primerParcial_sis457\Intermediate\Build\Win64\UE4Editor\Development\primerParcial_sis457\Definitions.primerParcial_sis457.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+C:\Users\LENOVO\Desktop\SIS457\primerParcial_sis457\Source\primerParcial_sis457/bloque.h
+C:\Users\LENOVO\Desktop\SIS457\primerParcial_sis457\Intermediate\Build\Win64\UE4Editor\Inc\primerParcial_sis457\bloque.generated.h
